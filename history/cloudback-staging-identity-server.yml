@@ -1,7 +1,7 @@
 url: https://app.staging.cloudback.it/identity/health
-status: up
-code: 200
-responseTime: 297
-lastUpdated: 2026-12-10T23:10:36.435Z
+status: down
+code: 502
+responseTime: 271
+lastUpdated: 2026-12-11T06:36:36.069Z
 startTime: 2024-08-17T11:13:12.403Z
 generator: Upptime <https://github.com/upptime/upptime>
