@@ -1,7 +1,7 @@
 url: https://app.staging.cloudback.it/health-workers
-status: up
-code: 200
-responseTime: 10232
-lastUpdated: 2026-12-10T23:10:47.109Z
+status: down
+code: 502
+responseTime: 158
+lastUpdated: 2026-12-11T06:36:51.541Z
 startTime: 2024-08-17T11:13:14.005Z
 generator: Upptime <https://github.com/upptime/upptime>
